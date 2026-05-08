@@ -1,0 +1,11 @@
+  Determining projects to restore...
+  All projects are up-to-date for restore.
+  EMS.Data -> /app/EMS.Data/bin/Debug/net10.0/EMS.Data.dll
+  EMS.Business -> /app/EMS.Business/bin/Debug/net10.0/EMS.Business.dll
+  EMS.Presentation -> /app/EMS.Presentation/bin/Debug/net10.0/EMS.Presentation.dll
+
+Build succeeded.
+    0 Warning(s)
+    0 Error(s)
+
+Time Elapsed 00:00:02.85

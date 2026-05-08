@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="EMS.Business/EMS.Business.csproj" />
+  <Project Path="EMS.Data/EMS.Data.csproj" />
+  <Project Path="EMS.Presentation/EMS.Presentation.csproj" />
+  <Project Path="EMS.Tests/EMS.Tests.csproj" />
+</Solution>
